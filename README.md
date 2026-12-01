@@ -4,6 +4,18 @@ Plataforma de gestão para consultorias fitness (personal trainers, estúdios e 
 
 > O código-fonte fica em um repositório privado. Este repositório apresenta o projeto. Posso mostrar o código e o app funcionando em uma conversa.
 
+## Telas
+
+Os dados abaixo são de exemplo (alunos fictícios).
+
+| Painel | Alunos |
+| --- | --- |
+| <img src="movepro_print_1.png" width="320"> | <img src="movepro_print_2.png" width="320"> |
+
+| Ficha de treino | Biblioteca de exercícios |
+| --- | --- |
+| <img src="movepro_print_3.png" width="320"> | <img src="movepro_print_4.png" width="320"> |
+
 ## O que o sistema faz
 
 - **Alunos:** cadastro com situação (aguardando início, ativa, pausada, encerrada), início da consultoria e vencimento
