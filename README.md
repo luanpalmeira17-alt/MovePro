@@ -30,7 +30,7 @@ Os dados abaixo são de exemplo (alunos fictícios).
 
 - Next.js e TypeScript
 - Supabase (banco PostgreSQL, autenticação e regras de permissão)
-- Testes automatizados (93 testes) e integração contínua com GitHub Actions
+- Testes automatizados (mais de 200 testes) e integração contínua com GitHub Actions
 - Publicação na Netlify
 
 ## O que aprendi construindo
